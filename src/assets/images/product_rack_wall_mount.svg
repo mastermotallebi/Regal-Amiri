@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" fill="none">
+  <defs>
+    <linearGradient id="bgWall" x1="0" y1="0" x2="600" y2="450" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#f7f4ef"/>
+      <stop offset="1" stop-color="#ebe5dc"/>
+    </linearGradient>
+    <linearGradient id="woodShelf" x1="120" y1="125" x2="480" y2="145" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#7c5a3c"/>
+      <stop offset="0.5" stop-color="#946e4c"/>
+      <stop offset="1" stop-color="#6b4b30"/>
+    </linearGradient>
+    <linearGradient id="brassBar" x1="120" y1="205" x2="480" y2="215" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#b68a3a"/>
+      <stop offset="0.5" stop-color="#dfc07a"/>
+      <stop offset="1" stop-color="#9e7428"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="450" fill="url(#bgWall)"/>
+  <!-- Subtle wall shadow -->
+  <ellipse cx="300" cy="395" rx="185" ry="12" fill="#d5cdc0" opacity="0.5"/>
+  <!-- Left & Right wall brackets -->
+  <rect x="148" y="138" width="12" height="190" rx="3" fill="#1b1b1e"/>
+  <rect x="440" y="138" width="12" height="190" rx="3" fill="#1b1b1e"/>
+  <!-- Wall mounting arms -->
+  <path d="M126 142 H160 V156 H126 Z" fill="#27272c"/>
+  <path d="M440 142 H474 V156 H440 Z" fill="#27272c"/>
+  <path d="M126 202 H154 V216 H126 Z" fill="#27272c"/>
+  <path d="M446 202 H474 V216 H446 Z" fill="#27272c"/>
+  <!-- Wall anchor plates -->
+  <circle cx="132" cy="149" r="9" fill="#141416"/>
+  <circle cx="468" cy="149" r="9" fill="#141416"/>
+  <circle cx="132" cy="209" r="9" fill="#141416"/>
+  <circle cx="468" cy="209" r="9" fill="#141416"/>
+  <!-- Solid Walnut Top Display Shelf -->
+  <rect x="115" y="122" width="370" height="18" rx="4" fill="url(#woodShelf)"/>
+  <rect x="115" y="137" width="370" height="4" fill="#593d25"/>
+  <!-- Folded display box / linen accent on shelf -->
+  <rect x="165" y="92" width="84" height="30" rx="3" fill="#eae4da" stroke="#cfc6b8" stroke-width="1.5"/>
+  <rect x="172" y="76" width="70" height="16" rx="2" fill="#d8cfc0"/>
+  <circle cx="410" cy="107" r="15" fill="#d4be98" opacity="0.85"/>
+  <!-- Brushed Brass Hanging Rail -->
+  <rect x="128" y="203" width="344" height="12" rx="6" fill="url(#brassBar)"/>
+  <!-- Minimal hangers hanging on the rail -->
+  <g stroke="#8a6321" stroke-width="3" stroke-linecap="round">
+    <path d="M210 203 C210 190 220 190 220 198"/>
+    <path d="M295 203 C295 190 305 190 305 198"/>
+    <path d="M380 203 C380 190 390 190 390 198"/>
+  </g>
+  <path d="M215 215 L178 242 H252 Z" fill="#6b4b30" stroke="#523722" stroke-width="1.5"/>
+  <path d="M300 215 L263 242 H337 Z" fill="#6b4b30" stroke="#523722" stroke-width="1.5"/>
+  <path d="M385 215 L348 242 H422 Z" fill="#6b4b30" stroke="#523722" stroke-width="1.5"/>
+</svg>

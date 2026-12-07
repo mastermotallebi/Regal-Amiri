@@ -1,0 +1,8 @@
+{
+  "name": "رگال امیری",
+  "description": "پیش‌نمایش فروشگاه اینترنتی رگال امیری— تولید و عرضه انواع رگال لباس",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

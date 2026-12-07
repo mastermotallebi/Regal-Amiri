@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" fill="none">
+  <defs>
+    <linearGradient id="bgDisp" x1="0" y1="0" x2="600" y2="450" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#f8f5f0"/>
+      <stop offset="1" stop-color="#eae2d5"/>
+    </linearGradient>
+    <linearGradient id="stoneTop" x1="130" y1="155" x2="470" y2="180" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#e6dfd4"/>
+      <stop offset="0.5" stop-color="#f3eee6"/>
+      <stop offset="1" stop-color="#dcd3c5"/>
+    </linearGradient>
+    <linearGradient id="goldFrame" x1="150" y1="160" x2="450" y2="360" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#b48634"/>
+      <stop offset="0.5" stop-color="#dfc07a"/>
+      <stop offset="1" stop-color="#996d22"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="450" fill="url(#bgDisp)"/>
+  <ellipse cx="300" cy="378" rx="190" ry="14" fill="#ccc4b6" opacity="0.55"/>
+  <!-- Outer Architectural Frame -->
+  <rect x="148" y="160" width="10" height="210" rx="2" fill="#1b1b1e"/>
+  <rect x="442" y="160" width="10" height="210" rx="2" fill="#1b1b1e"/>
+  <rect x="148" y="346" width="304" height="8" rx="2" fill="url(#goldFrame)"/>
+  <!-- Lower Travertine Shelf -->
+  <rect x="158" y="294" width="284" height="14" rx="2" fill="url(#stoneTop)" stroke="#ccc2b3" stroke-width="1"/>
+  <!-- Upper Travertine Tabletop -->
+  <rect x="132" y="148" width="336" height="18" rx="3" fill="url(#stoneTop)" stroke="#ccc2b3" stroke-width="1"/>
+  <!-- Folded Garments & Display Props on Table -->
+  <rect x="175" y="128" width="90" height="20" rx="3" fill="#d5cbbd"/>
+  <rect x="182" y="112" width="76" height="16" rx="3" fill="#c2b6a4"/>
+  <!-- Brass Bag / Accessory Stand on Table -->
+  <rect x="355" y="144" width="44" height="4" rx="1" fill="url(#goldFrame)"/>
+  <rect x="375" y="96" width="4" height="48" fill="url(#goldFrame)"/>
+  <path d="M358 96 H396" stroke="url(#goldFrame)" stroke-width="4" stroke-linecap="round"/>
+  <!-- Box on lower shelf -->
+  <rect x="255" y="266" width="90" height="28" rx="3" fill="#232327"/>
+  <rect x="260" y="264" width="80" height="4" rx="1" fill="url(#goldFrame)"/>
+</svg>

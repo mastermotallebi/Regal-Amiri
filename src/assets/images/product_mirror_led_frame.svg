@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" fill="none">
+  <defs>
+    <linearGradient id="bgMir" x1="0" y1="0" x2="600" y2="450" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#f7f4ef"/>
+      <stop offset="1" stop-color="#e8e1d5"/>
+    </linearGradient>
+    <linearGradient id="glassReflect" x1="210" y1="50" x2="390" y2="380" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.85"/>
+      <stop offset="0.45" stop-color="#e9e4dc" stop-opacity="0.7"/>
+      <stop offset="1" stop-color="#d7d0c4" stop-opacity="0.8"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="450" fill="url(#bgMir)"/>
+  <!-- Warm LED Halo Backlight Glow -->
+  <rect x="200" y="38" width="200" height="362" rx="10" fill="#f2d28b" opacity="0.42"/>
+  <ellipse cx="300" cy="410" rx="115" ry="10" fill="#cbc3b5" opacity="0.55"/>
+  <!-- Outer Matte Black Aluminum Frame -->
+  <rect x="210" y="46" width="180" height="346" rx="8" fill="#18181b"/>
+  <!-- Inner Mirror Glass -->
+  <rect x="218" y="54" width="164" height="330" rx="4" fill="url(#glassReflect)"/>
+  <!-- Inner Warm LED Light Strip -->
+  <rect x="226" y="62" width="148" height="314" rx="2" stroke="#fff6db" stroke-width="3" opacity="0.9"/>
+  <!-- Diagonal Glass Reflection Sheen -->
+  <polygon points="228,120 310,62 340,62 228,155" fill="#ffffff" opacity="0.5"/>
+  <polygon points="228,175 362,72 372,85 228,198" fill="#ffffff" opacity="0.28"/>
+  <!-- Touch Sensor Icon at bottom center -->
+  <circle cx="300" cy="356" r="7" stroke="#b48634" stroke-width="2" fill="none"/>
+  <!-- Rear Easel Stand Legs -->
+  <rect x="234" y="392" width="10" height="18" rx="2" fill="#18181b"/>
+  <rect x="356" y="392" width="10" height="18" rx="2" fill="#18181b"/>
+</svg>

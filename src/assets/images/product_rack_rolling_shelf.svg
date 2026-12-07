@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" fill="none">
+  <defs>
+    <linearGradient id="bgRoll" x1="0" y1="0" x2="600" y2="450" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#f8f5f0"/>
+      <stop offset="1" stop-color="#ebe4d8"/>
+    </linearGradient>
+    <linearGradient id="oakBase" x1="145" y1="340" x2="455" y2="365" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#c49e72"/>
+      <stop offset="0.5" stop-color="#d8b58b"/>
+      <stop offset="1" stop-color="#ae875b"/>
+    </linearGradient>
+    <linearGradient id="goldTop" x1="145" y1="90" x2="455" y2="100" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#b48634"/>
+      <stop offset="0.5" stop-color="#e3c57f"/>
+      <stop offset="1" stop-color="#9b7024"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="450" fill="url(#bgRoll)"/>
+  <ellipse cx="300" cy="404" rx="175" ry="12" fill="#cfc7b9" opacity="0.55"/>
+  <!-- Lockable Caster Wheels -->
+  <g fill="#1c1c20">
+    <circle cx="168" cy="390" r="11"/>
+    <circle cx="432" cy="390" r="11"/>
+    <circle cx="168" cy="390" r="4" fill="#b48634"/>
+    <circle cx="432" cy="390" r="4" fill="#b48634"/>
+    <rect x="163" y="366" width="10" height="16" rx="2"/>
+    <rect x="427" y="366" width="10" height="16" rx="2"/>
+  </g>
+  <!-- Outer Steel Frame -->
+  <rect x="148" y="88" width="12" height="278" rx="4" fill="#18181b"/>
+  <rect x="440" y="88" width="12" height="278" rx="4" fill="#18181b"/>
+  <!-- Bottom steel support -->
+  <rect x="148" y="354" width="304" height="12" rx="4" fill="#18181b"/>
+  <!-- Top Brass Hanging Bar with Extended Side Hooks -->
+  <rect x="122" y="88" width="356" height="11" rx="5.5" fill="url(#goldTop)"/>
+  <circle cx="122" cy="93.5" r="7" fill="#18181b"/>
+  <circle cx="478" cy="93.5" r="7" fill="#18181b"/>
+  <!-- Natural Oak Bottom Shoe & Box Shelf -->
+  <rect x="166" y="336" width="268" height="18" rx="4" fill="url(#oakBase)"/>
+  <rect x="166" y="350" width="268" height="4" fill="#936d45"/>
+  <!-- Minimalist Side Crossbars -->
+  <rect x="160" y="190" width="14" height="6" rx="2" fill="#2c2c31"/>
+  <rect x="426" y="190" width="14" height="6" rx="2" fill="#2c2c31"/>
+</svg>
